@@ -1,0 +1,10 @@
+pandas
+ShopifyAPI
+gspread
+google-auth
+python-dotenv
+google-auth-oauthlib
+google-api-python-client
+requests
+slack_sdk
+pytz
